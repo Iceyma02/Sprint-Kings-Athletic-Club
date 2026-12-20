@@ -1,3 +1,0 @@
-Drop photos in this folder.
-Files the site looks for: spikes-1.jpg (spikes, kit, equipment)
-Use .jpg, landscape or square, under 500 KB each (compress at squoosh.app).
