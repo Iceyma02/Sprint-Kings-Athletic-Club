@@ -1,3 +1,0 @@
-Drop photos in this folder.
-Files the site looks for: gym-1.jpg (gym and strength work)
-Use .jpg, landscape or square, under 500 KB each (compress at squoosh.app).
